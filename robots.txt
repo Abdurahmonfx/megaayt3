@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdurahmonfx.github.io/megatrading/sitemap.xml
